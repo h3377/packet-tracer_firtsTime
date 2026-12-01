@@ -13,6 +13,7 @@
 
 ## 2. Topology / الطوبولوجيا
 
+![Topology](images/topology.png)
 ```
 PC0 ─┐                              ┌─ PC4
 PC1 ─┼─ Switch0 ─ Router1 ─ Switch1 ┼─ PC3
