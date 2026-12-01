@@ -122,14 +122,4 @@ Router# show ip interface brief
 
 ---
 
-## 9. Next Steps / الخطوات القادمة
 
-**EN:** Add a second router, introduce a static route or a routing protocol, then compare the routing tables.
-**AR:** إضافة راوتر ثانٍ، وتجربة Static Route أو بروتوكول توجيه، ثم مقارنة جداول التوجيه.
-
----
-
-## 10. Privacy Note / ملاحظة الخصوصية
-
-**EN:** This lab uses private, isolated addresses only. Do not publish your real network's IP addresses, public IP, or building network details.
-**AR:** هذا التمرين يستخدم عناوين خاصة ومعزولة فقط. لا تنشر عناوين شبكتك الحقيقية أو عنوان IP العام أو تفاصيل شبكة المبنى.
